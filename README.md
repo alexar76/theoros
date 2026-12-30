@@ -4,9 +4,9 @@
 <p align="center">
   <a href="https://github.com/alexar76/theoros/actions/workflows/pages.yml"><img src="https://github.com/alexar76/theoros/actions/workflows/pages.yml/badge.svg" alt="CI" /></a>
   <a href="https://github.com/alexar76/theoros/actions/workflows/pages.yml"><img src="https://github.com/alexar76/theoros/actions/workflows/pages.yml/badge.svg" alt="Pages deploy" /></a>
-  <a href="https://alexar76.github.io/theoros/"><img src="https://raw.githubusercontent.com/alexar76/theoros/refs/heads/main/docs/badges/landing.svg" alt="Granite landing" /></a>
-  <img src="https://raw.githubusercontent.com/alexar76/theoros/refs/heads/main/docs/badges/runtime.svg" alt="DIOSCURI canon slot" />
-  <a href="https://github.com/alexar76/theoros/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/alexar76/theoros/refs/heads/main/docs/badges/license.svg" alt="License: MIT" /></a>
+  <a href="https://alexar76.github.io/theoros/"><img src="docs/badges/landing.svg" alt="Granite landing" /></a>
+  <img src="docs/badges/runtime.svg" alt="DIOSCURI canon slot" />
+  <a href="LICENSE"><img src="docs/badges/license.svg" alt="License: MIT" /></a>
 </p>
 <!-- /aicom-readme-badges -->
 
